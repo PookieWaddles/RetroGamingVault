@@ -1,0 +1,76 @@
+# The Retro Gaming Vault — Project Plan
+
+**Created by:** Manuel Corral
+
+## Project Overview
+
+The Retro Gaming Vault is a website dedicated to three classic video game consoles: the Nintendo Wii, Xbox 360, and PlayStation 2. The website explores the history, features, and popular games of each console.
+
+## Project Purpose
+
+The goal of this website is to provide an entertaining and informative experience for people interested in retro gaming. I chose this topic because I enjoy video games and wanted to create a website about something that personally interests me.
+
+## Target Audience
+
+- Video game enthusiasts
+- Retro gaming collectors
+- People interested in gaming history
+- Players looking to revisit older games
+
+## Website Structure
+
+The website consists of four pages:
+
+- index.html — Homepage and console comparison.
+- wii.html — Nintendo Wii history, features, and games.
+- xbox360.html — Xbox 360 history, features, and games.
+- ps2.html — PlayStation 2 history, features, and games.
+
+Each page uses the same navigation bar so visitors can easily move between different sections of the website.
+
+## Color Palette
+
+- Dark background: #12121C
+- Content background: #242432
+- Main purple accent: #A78BFA
+- Nintendo Wii blue: #39B9E8
+- Xbox 360 green: #78BE20
+- PlayStation 2 indigo: #5268E8
+
+I chose a dark background because it fits the gaming theme. Each console has its own accent color to give its page a unique appearance while keeping the overall website consistent.
+
+## Typography
+
+- Headings: Trebuchet MS
+- Body text: Arial
+
+These fonts were chosen because they are simple and easy to read.
+
+## HTML Structure
+
+The website uses semantic HTML elements such as header, nav, main, section, article, and footer. It also includes images, lists, tables, paragraphs, headings, and navigation links.
+
+## CSS Styling
+
+All four pages share an external stylesheet called style.css. The stylesheet uses margins, padding, borders, background colors, hover effects, and CSS Grid to organize and style the content.
+
+## Responsive Design and Accessibility
+
+The website uses media queries to adjust its layout depending on the size of the screen. The console and game cards are displayed in three columns on larger screens, two columns on medium screens, and one column on smaller screens.
+
+Images include descriptive alternative text, and the website uses contrasting colors to make text easier to read.
+
+## Development Process
+
+1. Choose a website topic.
+2. Plan the website structure and color scheme.
+3. Create the homepage.
+4. Create the shared CSS stylesheet.
+5. Create the three console landing pages.
+6. Collect and organize images.
+7. Test navigation, styling, and responsiveness.
+8. Make final corrections and submit the project.
+
+## Expected Outcome
+
+The finished website should provide visitors with an organized, accessible, and visually appealing way to learn about classic video game consoles while demonstrating my understanding of HTML and CSS.

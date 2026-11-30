@@ -1,0 +1,281 @@
+
+/* General Website Styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #12121C;
+    color: #EEEEEE;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: "Trebuchet MS", sans-serif;
+}
+
+h2 {
+    color: #A78BFA;
+}
+
+
+/* Header */
+
+header {
+    background-color: #12121C;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    color: #A78BFA;
+    font-size: 36px;
+    margin: 0;
+}
+
+header p {
+    color: #CCCCCC;
+    margin: 5px 0;
+}
+
+
+/* Navigation Bar */
+
+nav {
+    background-color: #242432;
+    border-bottom: 2px solid #A78BFA;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+    background-color: #39394D;
+    color: #A78BFA;
+}
+
+
+/* Main Content */
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 35px;
+}
+
+.intro {
+    text-align: center;
+    padding: 15px;
+}
+
+
+/* Console Grid */
+
+.console-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+
+/* Console Cards */
+
+.console-card {
+    background-color: #242432;
+    border: 2px solid #39394D;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.console-card:hover {
+    transform: translateY(-5px);
+}
+
+.console-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    background-color: white;
+    border-radius: 5px;
+}
+
+.console-card h3 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+
+/* Individual Console Colors */
+
+.wii {
+    border-color: #39B9E8;
+}
+
+.wii h3 {
+    color: #39B9E8;
+}
+
+.xbox {
+    border-color: #78BE20;
+}
+
+.xbox h3 {
+    color: #78BE20;
+}
+
+.ps2 {
+    border-color: #5268E8;
+}
+
+.ps2 h3 {
+    color: #9AA8FF;
+}
+
+
+/* Buttons */
+
+.button {
+    display: inline-block;
+    background-color: #A78BFA;
+    color: #12121C;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 15px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+.wii .button {
+    background-color: #39B9E8;
+}
+
+.xbox .button {
+    background-color: #78BE20;
+}
+
+.ps2 .button {
+    background-color: #5268E8;
+    color: white;
+}
+
+.button:hover {
+    filter: brightness(1.15);
+}
+
+
+/* Comparison Table */
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #242432;
+}
+
+caption {
+    padding: 10px;
+    color: #CCCCCC;
+}
+
+th, td {
+    border: 1px solid #454555;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #A78BFA;
+    color: #12121C;
+}
+
+tr:nth-child(even) {
+    background-color: #2E2E40;
+}
+
+
+/* Lists */
+
+main li {
+    margin-bottom: 8px;
+}
+
+
+/* Keyboard Accessibility */
+
+a:focus-visible {
+    outline: 3px solid white;
+    outline-offset: -3px;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #242432;
+    border-top: 2px solid #A78BFA;
+    text-align: center;
+    padding: 20px;
+    color: #CCCCCC;
+    font-size: 14px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+
+/* Responsive Design */
+
+@media screen and (max-width: 900px) {
+    .console-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .console-grid {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        padding: 10px 12px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}
